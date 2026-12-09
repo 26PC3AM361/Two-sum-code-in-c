@@ -1,6 +1,4 @@
 #include <stdio.h>
-
-// Finds two numbers in nums that add up to target and prints their indices
 void twoSum(int nums[], int size, int target) {
     for (int i = 0; i < size; i++) {
         for (int j = i + 1; j < size; j++) {
@@ -23,3 +21,4 @@ int main() {
 
     return 0;
 }
+ 
